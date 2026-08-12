@@ -1,16 +1,48 @@
-## Hi there 👋
+Hi, I'm Mehak Fatima 👋
 
-<!--
-**fatimariazahmed2-kh/fatimariazahmed2-kh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering Student | Developer | Problem Solver
 
-Here are some ideas to get you started:
+I'm a Software Engineering student passionate about building practical software, exploring web development, and turning ideas into real projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👩‍💻 About Me
+
+- 🎓 Software Engineering student
+- 💻 Interested in Software Development and Web Development
+- 🐍 Working with Python
+- ⚙️ Learning C and C++
+- 🌐 Exploring modern web technologies
+- 🚀 Building projects to strengthen my development skills
+
+🛠️ Technologies & Tools
+
+Languages
+
+Python • C • C++ • HTML • CSS
+
+Tools & Technologies
+
+Git • GitHub • VS Code • SQLite
+
+🚀 Featured Projects
+
+📚 librIQ
+
+A Library Management System designed to manage books, students, attendance, returns, notifications, reports, and analytics.
+
+Technologies: Python • CustomTkinter • SQLite • Pandas • Matplotlib
+
+🌱 Currently Learning
+
+- Web Development
+- Git & GitHub
+- Software Development Practices
+- AI-assisted Development
+- Building better and more user-focused applications
+
+🎯 Goal
+
+To continuously learn, build real projects, and grow as a software engineer.
+
+---
+
+Learning. Building. Improving.
